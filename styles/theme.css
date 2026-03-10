@@ -1,0 +1,28 @@
+﻿:root {
+  --color-primary: #6D28D9;
+  --color-secondary: #2563EB;
+  --color-highlight: #38BDF8;
+  --color-bg: #020617;
+  --color-neutral: #CBD5F5;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-neutral);
+}
+
+::selection {
+  background: var(--color-primary);
+  color: var(--color-neutral);
+}
+
+/* Keep SVG assets in sync with the palette even when inline fills/strokes are used. */
+svg [fill="#6D28D9"],
+svg [stroke="#6D28D9"] {
+  filter: drop-shadow(0 0 6px rgba(109, 40, 217, 0.25));
+}
+
+svg [fill="#38BDF8"],
+svg [stroke="#38BDF8"] {
+  filter: drop-shadow(0 0 6px rgba(56, 189, 248, 0.25));
+}
